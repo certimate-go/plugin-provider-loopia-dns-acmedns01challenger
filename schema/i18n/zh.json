@@ -1,0 +1,8 @@
+{
+  "plugin.loopia-dns.name": "Loopia",
+  "plugin.loopia-dns.description": "通过 Loopia 完成 ACME DNS-01 验证。",
+  "plugin.loopia-dns.access.apiUser": "API 用户",
+  "plugin.loopia-dns.access.apiPassword": "API 密码",
+  "plugin.loopia-dns.config.apiUrl": "API URL",
+  "plugin.loopia-dns.config.httpTimeout": "HTTP 超时"
+}

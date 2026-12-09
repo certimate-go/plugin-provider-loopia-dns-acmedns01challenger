@@ -1,0 +1,19 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "loopia-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiUrl",
+        "valueType": "text",
+        "labelKey": "plugin.loopia-dns.config.apiUrl"
+      },
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.loopia-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

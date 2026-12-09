@@ -1,0 +1,8 @@
+{
+  "plugin.loopia-dns.name": "Loopia",
+  "plugin.loopia-dns.description": "ACME DNS-01 via Loopia.",
+  "plugin.loopia-dns.access.apiUser": "API username",
+  "plugin.loopia-dns.access.apiPassword": "API password",
+  "plugin.loopia-dns.config.apiUrl": "API endpoint. Ex: https://api.loopia.se/RPCSERV or https://api.loopia.rs/RPCSERV",
+  "plugin.loopia-dns.config.httpTimeout": "API request timeout in seconds"
+}
